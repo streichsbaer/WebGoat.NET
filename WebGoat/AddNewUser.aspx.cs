@@ -14,7 +14,7 @@ namespace OWASP.WebGoat.NET
 {
 	public partial class AddNewUser : System.Web.UI.Page
 	{
-		const string passwordQuestion = "What is your favorite color";
+		const string passwordQuestion = "What is your favorite colour";
 
 	    protected void Page_Load(object sender, EventArgs e)
 	    {
@@ -97,4 +97,5 @@ namespace OWASP.WebGoat.NET
 		}
 	}
 }
+
 
